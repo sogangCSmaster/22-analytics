@@ -220,12 +220,12 @@
 .c4 { background: var(--chart-5); }
 .c5 { background: var(--chart-6); }
 
-/* ===== 바이너리큐브 브랜드 ===== */
+/* ===== 뉴오리진 브랜드 ===== */
 .brand {
-  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
-  padding: 6px 8px 14px; border-bottom: 1px solid var(--line); border-radius: 0;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  padding: 4px 8px 14px; border-bottom: 1px solid var(--line); border-radius: 0;
 }
-.brand-wordmark { width: 163px; height: 15px; display: block; flex: 0 0 auto; object-fit: contain; max-width: none; }
+.brand-wordmark { width: 148px; height: 32px; display: block; flex: 0 0 auto; object-fit: contain; max-width: none; }
 .brand-product { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brand); }
 .brand-symbol { display: block; object-fit: contain; }
 
@@ -237,7 +237,7 @@
 .icon-btn .icon { margin: auto; }
 
 /* 핵심 지표(실제 매출) 카드: 브랜드 그라데이션 */
-.card.primary { background: var(--brand-gradient); box-shadow: 0 10px 28px rgba(0, 56, 32, 0.22); }
+.card.primary { background: var(--brand-gradient); box-shadow: 0 10px 28px rgba(21, 77, 56, 0.22); }
 
 /* 빈 화면 아이콘 */
 .empty-icon { color: var(--primary); background: var(--primary-weak); font-size: 0; }
@@ -256,7 +256,7 @@
   content: ""; position: absolute; right: -120px; bottom: -120px; width: 420px; height: 420px; border-radius: 50%;
   background: radial-gradient(circle, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0) 70%);
 }
-.login-hero .login-wordmark { width: 261px; height: 24px; align-self: flex-start; }
+.login-hero .login-wordmark { width: 185px; height: 40px; align-self: flex-start; }
 .login-hero h2 { font-size: 40px; line-height: 1.2; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 var(--s-4); max-width: 520px; }
 .login-hero p { font-size: var(--fs-lead); line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin: 0; max-width: 460px; }
 .login-hero .login-tag { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); }
@@ -289,7 +289,7 @@
 .m-only { display: none; }
 .table th.cmp-col { color: var(--text-sub); }
 .table td.cmp-prev { color: var(--text-weak); }
-.table .cmp-col, .table .cmp-prev, .table .cmp-chg { background: rgba(0, 75, 41, 0.035); }
+.table .cmp-col, .table .cmp-prev, .table .cmp-chg { background: rgba(31, 107, 79, 0.04); }
 .barlist-chg { min-width: 60px; }
 .callout .chg { margin-left: 2px; vertical-align: 1px; }
 .stat-sub { flex-wrap: wrap; row-gap: 2px; }
@@ -324,8 +324,8 @@
   background-image:
     linear-gradient(to right, var(--scroll-bg, var(--bg)) 30%, rgba(255, 255, 255, 0)),
     linear-gradient(to left, var(--scroll-bg, var(--bg)) 30%, rgba(255, 255, 255, 0)),
-    radial-gradient(farthest-side at 0 50%, rgba(0, 40, 22, 0.16), rgba(0, 40, 22, 0)),
-    radial-gradient(farthest-side at 100% 50%, rgba(0, 40, 22, 0.16), rgba(0, 40, 22, 0));
+    radial-gradient(farthest-side at 0 50%, rgba(29, 29, 29, 0.14), rgba(29, 29, 29, 0)),
+    radial-gradient(farthest-side at 100% 50%, rgba(29, 29, 29, 0.14), rgba(29, 29, 29, 0));
   background-position: left center, right center, left center, right center;
   background-repeat: no-repeat;
   background-size: 24px 100%, 24px 100%, 10px 100%, 10px 100%;

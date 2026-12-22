@@ -151,7 +151,7 @@ pub struct Profile {
 }
 
 const SHOP_PATHS: &[PathDef] = &[
-    pd("/", "바이너리큐브 데모 쇼핑몰", 0.20, 0.34),
+    pd("/", "뉴오리진 데모 쇼핑몰", 0.20, 0.34),
     pd("/category/outer", "아우터", 0.08, 0.05),
     pd("/goods/winter-padding", "윈터 롱패딩", 0.085, 0.10),
     pd("/event/black-friday", "블랙프라이데이 최대 70%", 0.05, 0.09),
@@ -179,7 +179,7 @@ const SHOP_PATHS: &[PathDef] = &[
 ];
 
 const BRAND_PATHS: &[PathDef] = &[
-    pd("/", "바이너리큐브 데모 브랜드몰", 0.22, 0.36),
+    pd("/", "뉴오리진 데모 브랜드몰", 0.22, 0.36),
     pd("/collection/fw26", "26 FW 컬렉션", 0.10, 0.10),
     pd("/goods/signature-bag", "시그니처 레더 백", 0.09, 0.12),
     pd(

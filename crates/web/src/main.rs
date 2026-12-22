@@ -153,7 +153,7 @@ mod route_tests {
 fn App() -> Element {
     state::AppCtx::provide();
     rsx! {
-        document::Title { "BinaryCube Analytics" }
+        document::Title { "NewOrigin Analytics" }
         document::Link { rel: "stylesheet", href: PRETENDARD }
         document::Link { rel: "icon", r#type: "image/png", href: components::brand::FAVICON }
         document::Stylesheet { href: TOKENS_CSS }

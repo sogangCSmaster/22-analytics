@@ -1,44 +1,46 @@
 /*
  * 디자인 토큰
- * PG 관리자 페이지 같은 깔끔한 B2B 어드민 톤 + 바이너리큐브 브랜드 컬러.
- * 강조색은 primary(블루) 하나, 브랜드 그라데이션은 로고 타일·로그인·핵심 지표 카드에만 쓴다.
+ * 깔끔한 B2B 어드민 톤 + 뉴오리진(neworigin.co.kr) 브랜드 컬러.
+ * 강조색은 뉴오리진 포레스트 그린(#1F6B4F) 하나, 브랜드 그라데이션은 로그인·핵심 지표 카드에만 쓴다.
  */
 :root {
   --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* 바이너리큐브 브랜드 (binarycube.co.kr 기준)
-     brand     #004B29  딥그린 — 로고 색, 브랜드 패널·핵심 지표 카드·선택 상태
-     charcoal  #2E2E2E  차콜 — 본문 (사이트 본문색)
-     red       #FF264A  레드 — 사이트 포인트색. 감소·오류에만 쓰고 차트 항목색으로는 쓰지 않는다 */
-  --brand: #004b29;
-  --brand-strong: #003820;
-  --brand-tint: #e6f0eb;
-  --primary: #00704a;
-  --primary-strong: #004b29;
-  --primary-weak: #e6f2ec;
-  --accent: #004b29;
-  --accent-weak: #e6f0eb;
-  --navy: #1b2a22;
-  --brand-gradient: linear-gradient(140deg, #003820 0%, #004b29 55%, #0b6b42 100%);
+  /* 뉴오리진 브랜드 (neworigin.co.kr 기준)
+     point     #1F6B4F  포레스트 그린 — 사이트 포인트색(--point), CTA·선택 상태·브랜드 패널·핵심 지표 카드
+     espresso  #382F2D  딥 에스프레소 — 공식 워드마크 로고 색
+     charcoal  #1D1D1D  차콜 블랙 — 상단 브랜드 바·제목·본문
+     ivory     #F7F5F1  웜 아이보리 — 페이지 바탕
+     red       #D64545  코랄 레드 — 사이트 타임세일/강조색(--red), 감소·오류에만 사용 */
+  --brand: #1f6b4f;
+  --brand-strong: #154d38;
+  --brand-tint: #eaf3ef;
+  --primary: #1f6b4f;
+  --primary-strong: #154d38;
+  --primary-weak: #eaf3ef;
+  --accent: #382f2d;
+  --accent-weak: #f1f0f0;
+  --navy: #1d1d1d;
+  --brand-gradient: linear-gradient(140deg, #123e2e 0%, #1f6b4f 56%, #2b8362 100%);
 
-  --text: #2e2e2e;
-  --text-sub: #5b605d;
-  --text-weak: #8d928f;
-  --text-disabled: #b9bdba;
+  --text: #1d1d1d;
+  --text-sub: #555555;
+  --text-weak: #888888;
+  --text-disabled: #b6b6b6;
 
   --bg: #ffffff;
-  --bg-page: #f6f7f6;
-  --card: #eff1f0;
-  --line: #e2e5e3;
-  --hover: #f2f4f3;
+  --bg-page: #f7f5f1;
+  --card: #f1f0f0;
+  --line: #e5e5e5;
+  --hover: #f5f4f2;
 
-  --up: #0a8a55;
-  --up-weak: #e4f4ec;
-  --down: #ff264a;
-  --down-weak: #ffeaee;
-  --warn: #d9822b;
-  --warn-weak: #fcf1e6;
+  --up: #1f6b4f;
+  --up-weak: #e8f3ee;
+  --down: #d64545;
+  --down-weak: #fbecec;
+  --warn: #d4891c;
+  --warn-weak: #fdf3e3;
 
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -56,13 +58,13 @@
   --fs-display: 40px;
 
   --sidebar-w: 248px;
-  --shadow-pop: 0 8px 24px rgba(0, 40, 22, 0.12);
-  --chart-1: #004b29;
-  --chart-2: #3fa375;
-  --chart-3: #9fd4b9;
-  --chart-4: #2e2e2e;
-  --chart-5: #7fa08f;
-  --chart-6: #c9cdca;
+  --shadow-pop: 0 8px 24px rgba(29, 29, 29, 0.10);
+  --chart-1: #1f6b4f;
+  --chart-2: #4f9b7e;
+  --chart-3: #a6d0be;
+  --chart-4: #382f2d;
+  --chart-5: #8c7a72;
+  --chart-6: #cbc7c4;
   /* 이전 기간 비교 선 (회색 점선): 흰 배경 위에서 또렷한 중간 회색 */
-  --compare-line: #6f7672;
+  --compare-line: #7a7774;
 }

@@ -105,7 +105,7 @@ test("주소로 들어오면 로그인 화면으로 가고, 아무 값으로 로
   await page.locator(".demo-hint").waitFor();
   assert.match(await page.locator(".demo-hint").innerText(), /아무 이메일·비밀번호/);
   // 데모 계정이 미리 채워져 있다
-  assert.equal(await page.inputValue("input[type=email]"), "demo@binarycube.co.kr");
+  assert.equal(await page.inputValue("input[type=email]"), "demo@neworigin.co.kr");
   await settle(400);
   await page.screenshot({ path: join(SHOTS, "demo-login.png") });
   // 아무 값 (이메일 형식이 아니어도)
@@ -263,7 +263,7 @@ test("설정 탭과 관리 화면이 열린다", async () => {
 
   await page.click('.nav a:has-text("광고주·사용자")');
   await page.waitForURL(`${SITE}/admin`);
-  await page.locator('tr:has-text("바이너리큐브 데모")').first().waitFor({ timeout: 15000 });
+  await page.locator('tr:has-text("뉴오리진 데모")').first().waitFor({ timeout: 15000 });
 });
 
 test("깊은 주소를 새로 고쳐도 열린다 (404.html 폴백, 로그인 유지)", async () => {

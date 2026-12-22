@@ -121,7 +121,7 @@ fn me_requires_login_and_logout_clears() {
     login(&mut s);
     let me: MeResponse = get(&mut s, "/v1/auth/me");
     assert_eq!(me.orgs.len(), 1);
-    assert_eq!(me.orgs[0].name, "바이너리큐브 데모");
+    assert_eq!(me.orgs[0].name, "뉴오리진 데모");
     assert_eq!(me.orgs[0].role, Role::Admin);
     let names: Vec<i32> = me.orgs[0].projects.iter().map(|p| p.id).collect();
     assert_eq!(names, vec![1, 2]);

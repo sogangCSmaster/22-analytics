@@ -25,15 +25,15 @@ use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, HashMap};
 
 /// 데모 사용자
-pub const DEMO_EMAIL: &str = "demo@binarycube.co.kr";
+pub const DEMO_EMAIL: &str = "demo@neworigin.co.kr";
 pub const DEMO_NAME: &str = "데모 관리자";
 /// localStorage 키 (로그인 여부 + 변경한 설정)
 #[cfg_attr(not(feature = "demo"), allow(dead_code))]
-pub const STORAGE_KEY: &str = "at_demo_state_v1";
+pub const STORAGE_KEY: &str = "at_demo_state_v2";
 
 const DEMO_USER_ID: i64 = 1;
-const ORG_NAME: &str = "바이너리큐브 데모";
-const TRACKER_HOST: &str = "https://collect.binarycube.co.kr";
+const ORG_NAME: &str = "뉴오리진 데모";
+const TRACKER_HOST: &str = "https://collect.neworigin.co.kr";
 const MAX_RANGE_DAYS: i32 = 400;
 const MAX_LIMIT: u32 = 1000;
 const MAX_OFFSET: u64 = 100_000;
@@ -158,8 +158,8 @@ impl Default for DemoState {
             next_id: 100,
             users: vec![
                 user(DEMO_USER_ID, DEMO_EMAIL, DEMO_NAME, true),
-                user(2, "analyst@demo.binarycube.co.kr", "이분석", false),
-                user(3, "client@demo.binarycube.co.kr", "박광고주", false),
+                user(2, "analyst@demo.neworigin.co.kr", "이분석", false),
+                user(3, "client@demo.neworigin.co.kr", "박광고주", false),
             ],
             orgs: vec![OrgRec {
                 id: 1,
@@ -189,13 +189,13 @@ impl Default for DemoState {
                     1,
                     "데모 쇼핑몰",
                     "pk_demo_shop0001",
-                    "shop.demo.binarycube.co.kr",
+                    "shop.demo.neworigin.co.kr",
                 ),
                 seed_project(
                     2,
                     "데모 브랜드몰",
                     "pk_demo_brand002",
-                    "brand.demo.binarycube.co.kr",
+                    "brand.demo.neworigin.co.kr",
                 ),
             ],
         }
@@ -1444,9 +1444,9 @@ impl Reports<'_> {
             ]),
             ("scroll", "percent") => owned(&[("25", 0.4), ("50", 0.28), ("75", 0.2), ("90", 0.12)]),
             ("outbound_click", "url") => owned(&[
-                ("https://www.instagram.com/binarycube_demo", 0.5),
-                ("https://pf.kakao.com/_binarycube_demo", 0.3),
-                ("https://blog.naver.com/binarycube_demo", 0.2),
+                ("https://www.instagram.com/neworigin_demo", 0.5),
+                ("https://pf.kakao.com/_neworigin_demo", 0.3),
+                ("https://blog.naver.com/neworigin_demo", 0.2),
             ]),
             ("outbound_click", "domain") => owned(&[
                 ("www.instagram.com", 0.5),

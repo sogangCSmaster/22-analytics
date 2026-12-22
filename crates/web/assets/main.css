@@ -85,7 +85,7 @@ a { color: inherit; text-decoration: none; }
 .btn-primary { background: var(--primary); color: #fff; }
 .btn-primary:hover { background: var(--primary-strong); }
 .btn-secondary { background: var(--primary-weak); color: var(--primary); }
-.btn-secondary:hover { background: #d6e8ff; }
+.btn-secondary:hover { background: #dcebe4; }
 .btn-ghost { background: var(--card); color: var(--text-sub); }
 .btn-ghost:hover { background: var(--line); }
 .btn-danger { background: var(--down-weak); color: var(--down); }
