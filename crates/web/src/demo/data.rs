@@ -31,7 +31,7 @@ pub const PAID: usize = 5;
 /// 채널별 캠페인 (광고비·접점)
 pub fn campaigns(ch: &str) -> &'static [&'static str] {
     match ch {
-        "naver_sa" => &["브랜드검색", "패딩_키워드"],
+        "naver_sa" => &["브랜드검색", "홍삼_키워드"],
         "meta" => &["BF_리타겟팅", "신규_관심사"],
         "google_ads" => &["PMax_전체", "검색_브랜드"],
         "kakao" => &["카카오모먼트_BF", "비즈보드"],
@@ -152,26 +152,26 @@ pub struct Profile {
 
 const SHOP_PATHS: &[PathDef] = &[
     pd("/", "뉴오리진 데모 쇼핑몰", 0.20, 0.34),
-    pd("/category/outer", "아우터", 0.08, 0.05),
-    pd("/goods/winter-padding", "윈터 롱패딩", 0.085, 0.10),
+    pd("/category/health", "건강식품", 0.08, 0.05),
+    pd("/goods/red-ginseng", "홍삼정 스틱", 0.085, 0.10),
     pd("/event/black-friday", "블랙프라이데이 최대 70%", 0.05, 0.09),
     pd("/search", "검색 결과", 0.06, 0.01),
     pd("/cart", "장바구니", 0.06, 0.005),
-    pd("/goods/cashmere-knit", "캐시미어 니트", 0.055, 0.07),
-    pd("/category/knit", "니트", 0.05, 0.03),
-    pd("/goods/wool-coat", "울 핸드메이드 코트", 0.045, 0.06),
+    pd("/goods/probiotics", "프로바이오틱스 유산균", 0.055, 0.07),
+    pd("/category/beauty", "화장품", 0.05, 0.03),
+    pd("/goods/collagen", "저분자 콜라겐", 0.045, 0.06),
     pd("/order/checkout", "주문서 작성", 0.035, 0.0),
-    pd("/goods/down-vest", "경량 다운 베스트", 0.03, 0.04),
+    pd("/goods/lutein", "루테인 지아잔틴", 0.03, 0.04),
     pd("/mypage", "마이페이지", 0.03, 0.02),
     pd("/login", "로그인", 0.028, 0.01),
-    pd("/goods/fleece-jacket", "플리스 자켓", 0.025, 0.035),
+    pd("/goods/moisture-cream", "수분 크림", 0.025, 0.035),
     pd("/order/complete", "주문 완료", 0.02, 0.0),
     pd("/event/coupon", "쿠폰존", 0.02, 0.03),
     pd("/review", "상품 후기", 0.02, 0.01),
     pd("/signup", "회원가입", 0.015, 0.005),
     pd(
-        "/goods/winter-padding?color=black",
-        "윈터 롱패딩 (블랙)",
+        "/goods/red-ginseng?option=gift",
+        "홍삼정 스틱 (선물세트)",
         0.012,
         0.02,
     ),
@@ -180,26 +180,26 @@ const SHOP_PATHS: &[PathDef] = &[
 
 const BRAND_PATHS: &[PathDef] = &[
     pd("/", "뉴오리진 데모 브랜드몰", 0.22, 0.36),
-    pd("/collection/fw26", "26 FW 컬렉션", 0.10, 0.10),
-    pd("/goods/signature-bag", "시그니처 레더 백", 0.09, 0.12),
+    pd("/collection/skincare", "스킨케어 컬렉션", 0.10, 0.10),
+    pd("/goods/ampoule-set", "시그니처 앰플 세트", 0.09, 0.12),
     pd(
         "/event/black-friday",
         "블랙프라이데이 프라이빗 세일",
         0.05,
         0.08,
     ),
-    pd("/goods/silk-scarf", "실크 스카프", 0.06, 0.07),
-    pd("/goods/leather-wallet", "레더 지갑", 0.055, 0.06),
+    pd("/goods/repair-serum", "리페어 세럼", 0.06, 0.07),
+    pd("/goods/firming-cream", "탄력 크림", 0.055, 0.06),
     pd("/cart", "장바구니", 0.055, 0.005),
     pd("/brand/story", "브랜드 스토리", 0.05, 0.05),
-    pd("/lookbook", "룩북", 0.05, 0.04),
+    pd("/skin-guide", "피부 타입 가이드", 0.05, 0.04),
     pd("/search", "검색 결과", 0.04, 0.01),
     pd("/order/checkout", "주문서 작성", 0.035, 0.0),
     pd("/store", "매장 안내", 0.03, 0.03),
     pd("/mypage", "마이페이지", 0.03, 0.02),
     pd("/login", "로그인", 0.025, 0.01),
     pd("/order/complete", "주문 완료", 0.02, 0.0),
-    pd("/goods/cashmere-knit", "캐시미어 니트", 0.02, 0.03),
+    pd("/goods/sun-cream", "데일리 선크림", 0.02, 0.03),
     pd("/signup", "회원가입", 0.012, 0.005),
     pd("/event/coupon", "멤버십 쿠폰", 0.01, 0.01),
 ];
@@ -207,32 +207,32 @@ const BRAND_PATHS: &[PathDef] = &[
 const SHOP_ITEMS: &[Item] = &[
     Item {
         id: "P-1001",
-        name: "윈터 롱패딩",
-        price: 189_000,
+        name: "홍삼정 스틱",
+        price: 89_000,
     },
     Item {
         id: "P-1002",
-        name: "캐시미어 니트",
-        price: 79_000,
+        name: "프로바이오틱스 유산균",
+        price: 45_000,
     },
     Item {
         id: "P-1003",
-        name: "울 핸드메이드 코트",
-        price: 229_000,
-    },
-    Item {
-        id: "P-1004",
-        name: "경량 다운 베스트",
+        name: "저분자 콜라겐",
         price: 59_000,
     },
     Item {
+        id: "P-1004",
+        name: "루테인 지아잔틴",
+        price: 32_000,
+    },
+    Item {
         id: "P-1005",
-        name: "플리스 자켓",
-        price: 49_000,
+        name: "수분 크림",
+        price: 38_000,
     },
     Item {
         id: "P-1006",
-        name: "기모 조거 팬츠",
+        name: "비타민C 1000",
         price: 29_000,
     },
 ];
@@ -240,23 +240,23 @@ const SHOP_ITEMS: &[Item] = &[
 const BRAND_ITEMS: &[Item] = &[
     Item {
         id: "B-2001",
-        name: "시그니처 레더 백",
-        price: 389_000,
+        name: "시그니처 앰플 세트",
+        price: 189_000,
     },
     Item {
         id: "B-2002",
-        name: "실크 스카프",
-        price: 129_000,
+        name: "리페어 세럼",
+        price: 98_000,
     },
     Item {
         id: "B-2003",
-        name: "레더 지갑",
-        price: 159_000,
+        name: "탄력 크림",
+        price: 119_000,
     },
     Item {
         id: "B-2004",
-        name: "캐시미어 니트",
-        price: 219_000,
+        name: "데일리 선크림",
+        price: 42_000,
     },
 ];
 

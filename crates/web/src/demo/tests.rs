@@ -288,12 +288,22 @@ fn channels_pages_events_are_realistic() {
     let paths: Vec<&str> = pages.iter().map(|p| p.path.as_str()).collect();
     for p in [
         "/",
-        "/goods/winter-padding",
+        "/goods/red-ginseng",
         "/event/black-friday",
         "/cart",
         "/order/complete",
     ] {
         assert!(paths.contains(&p), "{p}");
+    }
+    // 건강식품·화장품 쇼핑몰 데모: 의류 예시 데이터가 남아 있으면 안 된다
+    for pid in [1, 2] {
+        let pages: Vec<PageRow> = get(&mut s, &query::pages(pid, r, "", 50));
+        for old in [
+            "padding", "outer", "knit", "coat", "vest", "jacket", "lookbook", "fw26", "bag",
+            "scarf", "wallet",
+        ] {
+            assert!(pages.iter().all(|p| !p.path.contains(old)), "{pid}: {old}");
+        }
     }
     assert!(pages.windows(2).all(|w| w[0].pageviews >= w[1].pageviews));
     // 경로 필터(부분 일치), limit
